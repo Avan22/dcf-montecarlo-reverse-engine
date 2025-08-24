@@ -1,0 +1,2 @@
+ticker,revenue0,years,growth_start,growth_end,ebit_margin_start,ebit_margin_end,roic_start,roic_end,tax_rate,rf,beta,erp,size_premium,cost_of_debt,equity_value_guess,debt_value,long_term_growth,net_debt,shares_out,market_ev,sims,growth_low,growth_mode,growth_high,ebit_margin_low,ebit_margin_mode,ebit_margin_high,roic_low,roic_mode,roic_high
+PTRN,1.796,5,0.25,0.12,0.05,0.08,0.12,0.15,0.256,0.045,1.10,0.055,0.000,0.065,2.5,0,0.025,-0.2153,0.160,2.8,1500,0.12,0.15,0.24,0.04,0.06,0.09,0.10,0.14,0.20

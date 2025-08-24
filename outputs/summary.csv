@@ -1,0 +1,2 @@
+ticker,base_ev,wacc,coe,p25_ev,p50_ev,p75_ev,sims_path,report_path
+PTRN,1.0120088105220597,0.10989365785714288,0.10550000000000001,0.854943486243932,1.004974849869593,1.1559251153190826,outputs/PTRN_sims.csv,outputs/PTRN_onepager.md
