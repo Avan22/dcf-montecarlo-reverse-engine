@@ -1,4 +1,4 @@
-# Clean DCF Project (CSV-only, auto-histogram, percentile table)
+#  DCF/reverse DCF Engine (CSV-only, auto-histogram, percentile table)
 
 ## Layout
 ```
